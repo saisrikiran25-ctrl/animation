@@ -1,6 +1,6 @@
 # A Single Photon
 
-A 7-minute, cut-free, looping journey through the universe, told by one particle of light.
+A ~2-minute, cut-free, looping journey through the universe, told by one particle of light.
 Star core → solar system → Pillars-of-Creation nebula → merging stars & kilonova → black hole →
 the tesseract beyond the horizon → a new star is born → back to the core.
 
