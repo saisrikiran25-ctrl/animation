@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>A Single Photon</title>
+<meta name="description" content="A seven-minute unbroken journey through the universe, told by a single particle of light." />
+<meta name="theme-color" content="#000000" />
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #000; overflow: hidden; cursor: default; }
+  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #cover { position: fixed; inset: 0; background: #000; z-index: 9; pointer-events: none; opacity: 1; transition: opacity 2.5s ease .2s; }
+  #cover.gone { opacity: 0; }
+  #hud { position: fixed; right: 0; bottom: 0; padding: 0 26px 22px; z-index: 5; opacity: 0; transition: opacity .8s; }
+  #hud.on { opacity: 1; }
+  #snd { width: 32px; height: 32px; border: 0; background: transparent; cursor: pointer; color: #e8dcc4; opacity: .65; display: grid; place-items: center; }
+  #snd:hover { opacity: 1; }
+  #snd.off svg .w { display: none; }
+  #snd.hint { animation: hint 2.4s ease-in-out infinite; }
+  @keyframes hint { 50% { opacity: .15; } }
+  /* the sound icon is visible for the first seconds so people know a click unlocks audio */
+  #hud.first { opacity: 1; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="cover"></div>
+<div id="hud" class="first">
+  <button id="snd" aria-label="Sound" class="hint">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+  </button>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
